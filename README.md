@@ -10,3 +10,10 @@ FIFO (First In, First Out) – Queue Data Structure
 
 Objective
 To provide an organised and efficient way to manage print requests, reduce waiting time, and simplify the printing process.
+
+Project Highlights
+
+- Simple and user-friendly interface.
+- Unique token generation for print requests.
+- Automatic removal of completed print jobs.
+- Efficient handling of multiple print requests.
