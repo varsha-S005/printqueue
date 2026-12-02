@@ -18,4 +18,3 @@ Project Highlights
 - Automatic removal of completed print jobs.
 - Efficient handling of multiple print requests.
 
-Contributed by Prarthana M G.
